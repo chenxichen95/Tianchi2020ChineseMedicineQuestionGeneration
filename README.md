@@ -1,3 +1,5 @@
+
+
 # 1.所使用的依赖
 
 1. **操作系统版本:** Ubuntu 16.04 LTS
@@ -165,7 +167,7 @@ $T$ 是缩放因子。
     
     + 对抗训练的 $\epsilon$  (ADV_epsilon) : WoBERT 为 0.3， WoNEZHA 为 0.1
     
-    + Teache model 在 Student loss 中所占的权重 (teacher_rate) : 0.5
+    + Teacher model 在 Student loss 中所占的权重 (teacher_rate) : 0.5
     
     + 温度系数 (temperature) : 10
     
@@ -179,4 +181,4 @@ $T$ 是缩放因子。
 
 在进行问题生成时，对于每个 token 的预测，将两个模型预测的 logits 进行平均加权求和，让预测出来的 token 尽量在 **WoBERT** 和 **WoNEZHA** 中得分靠前。  
 
-我们采用 beam search 的方式，来对测试集进行问题生成， beam 的个数为 5 。	
+我们采用 beam search 的方式，来对测试集进行问题生成， beam 的个数为 5 。
